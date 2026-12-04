@@ -4,7 +4,7 @@
 
 **https://github.com/DrNetzach/dsh-claude-sim**
 
-当前状态：`package.json` 里的仓库地址已填好，`origin` 已配置，本地分支已基于远端 `main`（远端目前只有一个初始化 README）。下面只剩 **Git 身份、commit、push**。
+当前状态：`package.json` 里的仓库地址已填好，`origin` 已配置为 SSH，本地 `main` 已跟踪 `origin/main`；v0.1.0 首次提交 `9252aff` 已推送。下面保留完整流程，首次推送已完成，后续更新可直接从第 3 步开始。
 
 > 不要提交 `.internal/`、`.dsh/`、真实扫描/报告、配置备份、密钥或任何本机路径。`.gitignore` 已覆盖这些内容，下面的 `git status` 检查不要跳过。
 
@@ -40,11 +40,13 @@ git config user.email "你的 GitHub 邮箱"
 git remote -v
 ```
 
+当前仓库使用 SSH（`git@github.com:DrNetzach/dsh-claude-sim.git`）；本机已配置可用的 SSH key。若你更习惯 HTTPS，也可以改成 `https://github.com/DrNetzach/dsh-claude-sim.git`，两种方式都能推。
+
 预期：
 
 ```text
-origin  https://github.com/DrNetzach/dsh-claude-sim.git (fetch)
-origin  https://github.com/DrNetzach/dsh-claude-sim.git (push)
+origin  git@github.com:DrNetzach/dsh-claude-sim.git (fetch)
+origin  git@github.com:DrNetzach/dsh-claude-sim.git (push)
 ```
 
 如果以后改仓库名，把 `package.json` 三处 URL 和 remote 一起改掉。  
@@ -71,6 +73,8 @@ git status --short
 ---
 
 ## 4. 提交并推送
+
+首次 `v0.1.0` 已推送；以后改完代码用：
 
 ```powershell
 git add .
