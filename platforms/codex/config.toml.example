@@ -1,0 +1,4 @@
+# Codex CLI / IDE 扩展配置片段（合并到 ~/.codex/config.toml）
+[mcp_servers.claude_simulator]
+command = "node"
+args = ["C:/path/to/dsh-claude-sim/mcp/server.js", "--surface", "codex-cli"]

@@ -1,0 +1,23 @@
+{
+  "dock": {
+    "button": "Claude 体检",
+    "running": "正在开启体检…",
+    "title": "在独立新会话中运行只读 Claude 使用环境体检"
+  },
+  "settings": {
+    "title": "Claude 模拟器设置",
+    "hint": "修改后立即保存，仅影响下一次点击「Claude 体检」。普通聊天不加载角色。",
+    "reset": "恢复默认",
+    "mode": "默认扫描模式",
+    "mode.full": "完整体检 (full)",
+    "mode.quick": "快速扫描 (quick)",
+    "proxy": "预期网络路径",
+    "proxy.unset": "每次体检前确认（默认）",
+    "proxy.true": "声明应走代理",
+    "proxy.false": "直连 / 未声明代理"
+  },
+  "card": {
+    "title": "⚠️ 封号风险提醒（模拟）",
+    "disclaimer": "这不是 Anthropic 的判定，也不代表封号概率。"
+  }
+}

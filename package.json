@@ -1,0 +1,81 @@
+{
+  "name": "dsh-claude-sim",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial, Windows-first DSH native plugin and local MCP server for read-only Claude environment checkup (M2 preview).",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./lib/*": "./lib/*"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "lib/**/*.js",
+    "mcp/*.js",
+    "platforms/**",
+    "docs/**",
+    "README.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "Claude Simulator contributors",
+  "license": "MIT",
+  "keywords": [
+    "claude",
+    "dsh",
+    "mcp",
+    "windows",
+    "environment-checkup",
+    "diagnostics",
+    "codex",
+    "antigravity"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DrNetzach/dsh-claude-sim.git"
+  },
+  "homepage": "https://github.com/DrNetzach/dsh-claude-sim#readme",
+  "bugs": {
+    "url": "https://github.com/DrNetzach/dsh-claude-sim/issues"
+  },
+  "dependencies": {},
+  "scripts": {
+    "test": "node test/run-all.mjs --unit",
+    "test:smoke": "node test/run-all.mjs --smoke",
+    "test:all": "node test/run-all.mjs --all",
+    "verify": "node test/verify.mjs",
+    "dsh-smoke": "node test/dsh-entry.mjs",
+    "verify:mcp": "node test/mcp-verify.mjs",
+    "verify:client": "node test/client-sim.mjs",
+    "verify:config": "node test/config-verify.mjs",
+    "verify:welfare": "node test/welfare-verify.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

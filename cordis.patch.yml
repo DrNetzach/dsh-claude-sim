@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-claude-sim
+      name: 'dsh-claude-sim'
+      config:
+        enabled: true
