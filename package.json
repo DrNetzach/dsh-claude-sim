@@ -32,7 +32,7 @@
     "node": ">=20.0.0"
   },
   "author": "Claude Simulator contributors",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "claude",
     "dsh",
