@@ -119,6 +119,8 @@ npm run test:all
 
 ## 许可、来源与文档
 
-- **许可证**：[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）。这是源码可用许可，不是 OSI 认可的开源许可。
+- **许可证**：[MIT + No Capture License (MITNC-1.1)](LICENSE)（SPDX：`LicenseRef-MITNC-1.1`）。这是源码可用许可，不是 OSI 认可的开源许可。
+
+此前已按 MIT 或 MITNC-1.0 发布的副本仍保有原许可。新版的排除条件以 LICENSE 第 2 条为准。
 - **检查项来源说明**：[docs/ATTRIBUTION.md](docs/ATTRIBUTION.md)。本项目参考了 `Table-ClaudeGuide` 分别观察网页、终端、DNS 与浏览器行为的思路，但**未分发上游任何脚本、截图或表格**，所有检查项、数据格式、判据与中文文案均独立重写。
 - **更多文档**：[设计文档](docs/DESIGN.md) · [平台矩阵](docs/PLATFORM_MATRIX.md) · [安全说明](SECURITY.md) · [贡献指南](CONTRIBUTING.md) · [更新日志](CHANGELOG.md) · [Git / GitHub 推送指南](GIT_PUSH_GUIDE.md)
